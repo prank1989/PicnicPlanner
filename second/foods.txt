@@ -1,0 +1,885 @@
+FRUIT Strawberry
+CHEESE Gospel Green
+CHEESE Feta (Australian)
+DRINK Brandlin Cabernet Sauvignon Mount Veeder
+CHEESE Emmental
+DRINK Izze
+CHEESE King Island Cape Wickham Brie
+CHEESE Leicester
+CHEESE Fruit Cream Cheese
+CHEESE Soumaintrain
+FRUIT Jujube
+FRUIT Orange
+FRUIT Jostaberry
+DRINK Calcareous Syrah Paso Robles Devil's Canyon
+CHEESE Bergere Bleue
+CHEESE Ardrahan
+CHEESE Livarot
+DRINK Mott's
+CHEESE Coulommiers
+CHEESE Berkswell
+CHEESE Murol
+CHEESE Frinault
+CHEESE Tomme de Savoie
+CHEESE Camembert de Normandie
+DRINK G.B. Burlotto Barolo Monvigliero
+CHEESE Pencarreg
+CHEESE Telemea
+FRUIT Pomegranate
+CHEESE Crema Mexicana
+FRUIT Ilama Fruit
+FRUIT Loquat
+CHEESE Smoked Gouda
+DRINK Damavand
+DRINK Poggio Landi Brunello di Montalcino
+CHEESE Whitestone Farmhouse
+CHEESE Ardi Gasna
+CHEESE Myzithra
+CHEESE Dreux a la Feuille
+CHEESE Idaho Goatster
+CHEESE Lincolnshire Poacher
+CHEESE Pinconning
+DRINK Guido Berlucchi Brut Rosé Franciacorta '61
+CHEESE Loddiswell Avondale
+DRINK Clos de los Siete Uco Valley
+FRUIT Raspberry
+CHEESE Asiago
+FRUIT Japanese plum
+CHEESE Caciotta
+FRUIT Salak
+FRUIT Jackfruit
+CHEESE Allgauer Emmentaler
+FRUIT Cranberry
+CHEESE Sveciaost
+CHEESE Idiazabal
+CHEESE Bruder Basil
+CHEESE Raclette
+CHEESE Richelieu
+CHEESE Herve
+DRINK Xinomavro
+CHEESE Fougerus
+CHEESE Abertam
+CHEESE Tomme d'Abondance
+CHEESE Bel Paese
+CHEESE Edam
+FRUIT Blueberry
+CHEESE Bra
+CHEESE Bandal
+CHEESE Iberico
+CHEESE Boulette d'Avesnes
+CHEESE Bonchester
+CHEESE Waterloo
+CHEESE Shelburne Cheddar
+CHEESE Rigotte
+CHEESE Chontaleno
+CHEESE Abbaye de Belloc
+CHEESE Zanetti Grana Padano
+DRINK Bubble up
+CHEESE Broccio Demi-Affine
+CHEESE Chabichou du Poitou
+CHEESE Cream Havarti
+CHEESE Beaufort
+DRINK Faust Cabernet Sauvignon Coombsville The Pact
+CHEESE Fourme de Haute Loire
+CHEESE Civray
+CHEESE Mine-Gabhar
+CHEESE Abbaye du Mont des Cats
+CHEESE Grana
+CHEESE Petit-Suisse
+CHEESE Kugelkase
+DRINK Bodegas Beronia Rioja Gran Reserva
+CHEESE La Vache Qui Rit
+CHEESE Mimolette
+FRUIT Pineapple
+DRINK Luis Seabra Douro Xisto Ilimitado
+CHEESE Lairobell
+CHEESE Bleu de Laqueuille
+CHEESE Rouleau De Beaulieu
+DRINK Alta Vista Atemporal Albaneve Vineyard Uco Valley
+CHEESE Cabecou
+DRINK Ramune
+DRINK Bilbor
+CHEESE Cream Cheese
+FRUIT Star apple
+CHEESE Gornyaltajski
+CHEESE Fynbo
+CHEESE Sage Derby
+CHEESE Poivre d'Ane
+FRUIT Raisin
+DRINK Cavallotto Barolo Bricco Boschis
+CHEESE Zanetti Parmigiano Reggiano
+CHEESE Timboon Brie
+CHEESE Meyer Vintage Gouda
+FRUIT Apricot
+CHEESE Cwmtawe Pecorino
+CHEESE Ossau Fermier
+CHEESE Metton (Cancoillotte)
+CHEESE Tomme de Romans
+CHEESE Toma
+FRUIT Satsuma
+CHEESE Graddost
+CHEESE Salers
+FRUIT Cempedak
+CHEESE Geitost
+CHEESE Sharpam
+DRINK Bodegas Ateca Garnacha Calatayud Atteca Armas Old Vines
+CHEESE Queso del Montsec
+CHEESE Caravane
+FRUIT White sapote
+DRINK Chalk Hill Chardonnay Sonoma Coast
+FRUIT African cucumber
+CHEESE Leafield
+FRUIT Loganberry
+FRUIT White currant
+CHEESE Carre de l'Est
+CHEESE Garrotxa
+CHEESE Llanglofan Farmhouse
+CHEESE Jindi Brie
+CHEESE Tilsit
+CHEESE Flower Marie
+FRUIT Zucchini
+CHEESE Sussex Slipcote
+CHEESE Tamie
+CHEESE Shropshire Blue
+FRUIT Purple mangosteen
+DRINK Bastianich Friulano Friuli Colli Orientali Vini Orsone
+CHEESE Ubriaco alla Birra
+CHEESE Cotija
+CHEESE Cashel Blue
+FRUIT Miracle fruit
+FRUIT Star fruit
+CHEESE Serat
+DRINK Chateau Ste. Michelle-Dr. Loosen Riesling Columbia Valley Eroica
+CHEESE Curworthy
+DRINK Salcheto Vino Nobile di Montepulciano Riserva
+FRUIT Mandarine
+CHEESE Crottin du Chavignol
+CHEESE Wellington
+FRUIT Grape
+CHEESE Balaton
+DRINK Ben Haines Syrah Grampians
+CHEESE Graviera
+CHEESE Dessertnyj Belyj
+CHEESE Loch Arthur Farmhouse
+CHEESE Weichkaese
+FRUIT Ackee
+FRUIT Buddha's hand (fingered citron)
+FRUIT Guava
+CHEESE Parmigiano Reggiano
+CHEESE Mahon
+CHEESE Grafton Village Cheddar
+CHEESE Brillat-Savarin
+CHEESE Greve
+CHEESE Pecorino
+CHEESE Gris de Lille
+CHEESE Evora De L'Alentejo
+CHEESE Saaland Pfarr
+CHEESE Boursin
+CHEESE Jubilee Blue
+CHEESE Wensleydale
+CHEESE Venaco
+DRINK Wittmann Riesling Trocken Rheinhessen Westhofener
+CHEESE Calenzana
+CHEESE Tymsboro
+CHEESE Gorgonzola
+DRINK Detert Cabernet Franc Oakville
+DRINK Tedeschi Amarone della Valpolicella Marne
+CHEESE Ackawi
+CHEESE Cure Nantais
+CHEESE Herriot Farmhouse
+CHEESE Queso Blanco con Frutas
+DRINK Cottee's
+CHEESE Tomme de Chevre
+CHEESE Taleggio
+CHEESE Dauphin
+CHEESE Gubbeen
+CHEESE P'tit Berrichon
+DRINK Vermillion Sierra Foothills-Sonoma County
+FRUIT Apple
+DRINK J2O
+CHEESE Regal de la Dombes
+CHEESE Yorkshire Blue
+CHEESE Mozzarella di Bufala
+CHEESE Malvern
+DRINK Mecca Cola
+CHEESE Galette du Paludier
+FRUIT Crab apple
+FRUIT Monstera deliciosa
+CHEESE Mondseer
+DRINK Mauro Molino Barolo
+CHEESE Folded
+CHEESE Urdă
+CHEESE Basket Cheese
+CHEESE Dunbarra
+CHEESE Ricotta
+FRUIT Durian
+CHEESE Isle of Mull
+CHEESE Plateau de Herve
+CHEESE Polkolbin
+CHEESE Touree de L'Aubier
+CHEESE Sancerre
+CHEESE Ami du Chambertin
+CHEESE Monterey Jack Dry
+FRUIT Lychee
+CHEESE Leerdammer
+CHEESE Barry's Bay Cheddar
+FRUIT Cherimoya
+CHEESE Yarra Valley Pyramid
+CHEESE Dorset Blue Vinney
+CHEESE Gaperon a l'Ail
+DRINK Tango
+CHEESE Queso Jalapeno
+CHEESE Provolone (Australian)
+CHEESE Truffe
+DRINK Kamen Cabernet Sauvignon Moon Mountain District Lava Block
+CHEESE Vacherin-Fribourgeois
+CHEESE Nantais
+CHEESE Bishop Kennedy
+DRINK Volvic
+CHEESE Aubisque Pyrenees
+DRINK Merum Priorati Priorat Destí
+CHEESE Washed Rind Cheese
+CHEESE Texas Goat Cheese
+CHEESE Monastery Cheeses
+CHEESE Penamellera
+DRINK Crusha
+CHEESE Esbareich
+CHEESE Hereford Hop
+CHEESE Port Nicholson
+CHEESE Mozzarella
+CHEESE Zamorano
+CHEESE Beenleigh Blue
+CHEESE Dutch Mimolette (Commissiekaas)
+CHEESE Cuajada
+CHEESE Lajta
+CHEESE Castellano
+CHEESE Saint-Marcellin
+FRUIT Mouse melon
+CHEESE Buxton Blue
+CHEESE Braudostur
+FRUIT Plumcot
+CHEESE Bleu Des Causses
+CHEESE Vendomois
+CHEESE Plymouth Cheese
+DRINK MacDonald Cabernet Sauvignon Oakville
+CHEESE Buffalo
+CHEESE Sbrinz
+FRUIT Banana
+FRUIT Mango
+CHEESE Buchette d'Anjou
+FRUIT Nance
+CHEESE Vulscombe
+CHEESE Panela
+CHEESE Matocq
+CHEESE Lancashire
+CHEESE Grabetto
+CHEESE Selles sur Cher
+CHEESE Frying Cheese
+CHEESE Kenafa
+DRINK Sparkman Cabernet Sauvignon Columbia Valley Holler
+CHEESE Juustoleipa
+CHEESE Requeson
+CHEESE Finn
+FRUIT Cactus pear
+CHEESE Gratte-Paille
+DRINK Nestle Bottled Water
+CHEESE Kikorangi
+CHEESE Queso Quesadilla
+CHEESE Fresh Ricotta
+DRINK Paraje Altamira Zaha Toko Vineyard Malbec Cabernet Sauvignon
+FRUIT Melon
+FRUIT Tamarillo
+CHEESE Feta
+DRINK Graci Etna
+CHEESE Ubriaco all'Amarone
+CHEESE Jarlsberg
+CHEESE Corleggy
+DRINK Polar Beverages
+FRUIT Canistel
+DRINK Château Pichon Longueville Lalande Pauillac
+FRUIT Honeydew
+CHEESE Maasdam
+CHEESE Havarti
+CHEESE Queso Fresco
+CHEESE Yarg Cornish
+DRINK Vittel
+CHEESE Le Roule
+FRUIT Boysenberry
+CHEESE Esrom
+CHEESE Chevres
+CHEESE Mahoe Aged Gouda
+FRUIT Finger Lime
+CHEESE Tomme des Chouans
+CHEESE Beauvoorde
+CHEESE Port-Salut
+CHEESE Alverca
+FRUIT Breadfruit
+CHEESE Queso del Tietar
+FRUIT Prune
+CHEESE Mothais a la Feuille
+CHEESE Ambert
+DRINK Borsec
+CHEESE Tronchon
+CHEESE Patefine Fort
+DRINK Rivers-Marie Cabernet Sauvignon St. Helena Panek Vineyard
+FRUIT Elderberry
+FRUIT Kiwano
+CHEESE Queso Fresco (Adobera)
+CHEESE Pave de Chirac
+DRINK Salvestrin Cabernet Sauvignon St. Helena Dr. Crane Vineyard
+DRINK Buxton
+DRINK Salvatore Molettieri Taurasi Vigna Cinque Querce
+DRINK Yoo-hoo
+CHEESE Pant ys Gawn
+FRUIT Blackcurrant
+CHEESE Fontina Val d'Aosta
+CHEESE Cold Pack
+CHEESE Pyramide
+DRINK Aquafina
+CHEESE Wigmore
+CHEESE Briquette de Brebis
+CHEESE Limburger
+DRINK Bodegas Pazo de Barrantes Albariño Rias Baixas
+CHEESE Tyn Grug
+CHEESE Le Fium Orbo
+CHEESE Oszczypek
+DRINK Filipa Pato Bairrada White Nossa Calcário
+FRUIT Avocado
+CHEESE Neufchatel (Australian)
+CHEESE Asadero
+CHEESE Castigliano
+CHEESE Brin d' Amour
+CHEESE Queso Para Frier
+CHEESE Coquetdale
+CHEESE Vasterbottenost
+CHEESE Cendre d'Olivet
+CHEESE Golden Cross
+CHEESE Selva
+FRUIT Pineberry
+CHEESE Flor de Guia
+CHEESE Little Rydings
+CHEESE Maribo
+DRINK Carol Shelton Zinfandel Mendocino County Wild Thing Old Vine
+DRINK Masafi
+CHEESE La Taupiniere
+DRINK Bodega Matarromera Ribera del Duero Crianza
+CHEESE Tyning
+CHEESE Beyaz Peynir
+CHEESE Tasmania Highland Chevre Log
+FRUIT Juniper berry
+CHEESE Menonita
+CHEESE Gowrie
+CHEESE Hushallsost
+DRINK Robinsons
+FRUIT Feijoa
+CHEESE Leyden
+CHEESE Blue
+FRUIT Huckleberry
+CHEESE Siraz
+DRINK Hickinbotham Shiraz McLaren Vale Brooks Road
+FRUIT Yuzu
+CHEESE Xynotyro
+CHEESE Fiore Sardo
+CHEESE Anneau du Vic-Bilh
+CHEESE Molbo
+CHEESE Gloucester
+CHEESE Queso de Murcia
+DRINK Kinsman Eades Cabernet Sauvignon Calistoga La Voleuse du Chagrin
+DRINK Colli di Lapio Fiano di Avellino
+CHEESE String
+DRINK Luca Malbec Uco Valley Old Vine
+CHEESE Cornish Pepper
+CHEESE Quercy Petit
+DRINK Virgin Vanilla Cola
+CHEESE Basing
+CHEESE Aragon
+DRINK Louis Jadot Beaune Clos des Ursules Domaine des Héritiers
+CHEESE Tillamook Cheddar
+CHEESE Fresh Jack
+CHEESE Sweet Style Swiss
+FRUIT Jabuticaba
+CHEESE Devon Garland
+CHEESE Bryndza
+DRINK RC cola
+CHEESE Cabrales
+CHEESE Fleur du Maquis
+CHEESE Babybel
+CHEESE Sraffordshire Organic
+CHEESE Casciotta di Urbino
+CHEESE Bleu de Gex
+CHEESE Seriously Strong Cheddar
+CHEESE Mycella
+CHEESE Pate de Fromage
+DRINK Le Chiuse Brunello di Montalcino
+DRINK Dominus Estate Napa Valley
+CHEESE Toscanello
+CHEESE Pave d'Affinois
+FRUIT Mulberry
+DRINK Taste Farm
+FRUIT Icaco
+CHEESE Aromes au Gene de Marc
+CHEESE Cojack
+CHEESE Niolo
+CHEESE Sottocenare al Tartufo
+CHEESE King River Gold
+CHEESE Bocconcini (Australian)
+FRUIT Lime
+DRINK De Martino Cabernet Sauvignon Maipo Valley Legado Reserva
+CHEESE Crowley
+CHEESE Romano
+DRINK Voss
+CHEESE Bath Cheese
+DRINK Schloss Lieser Riesling Kabinett Mosel Juffer
+CHEESE Neufchatel
+CHEESE Curd
+CHEESE Bosworth
+CHEESE Aisy Cendre
+DRINK Château Berliquet St.-Emilion
+DRINK Kool-Aid
+FRUIT Cloudberry
+DRINK Cantina del Pino Barbaresco
+FRUIT Açaí
+CHEESE Appenzell
+CHEESE Fromage Frais
+CHEESE Bakers
+DRINK Alexana Pinot Noir Dundee Hills Revana Vineyard
+CHEESE Ridder
+CHEESE Gastanberra
+CHEESE Morbier Cru de Montagne
+CHEESE Valencay
+CHEESE Boursault
+CHEESE Gammelost
+CHEESE Maroilles
+CHEESE Brebis du Lochois
+CHEESE Cotherstone
+CHEESE Airedale
+DRINK Château de Vaudieu Châteauneuf-du-Pape
+FRUIT Date
+CHEESE Sardo Egyptian
+FRUIT Grewia asiatica
+CHEESE Rocamadour
+CHEESE Sourire Lozerien
+FRUIT Peach
+CHEESE Dunlop
+CHEESE Hipi Iti
+CHEESE Grand Vatel
+FRUIT Xigua melon
+DRINK Zena Crown Vineyard Pinot Noir Eola-Amity Hills Slope
+CHEESE Lou Palou
+CHEESE Vignotte
+DRINK Thompson Estate Cabernet Sauvignon Margaret River Four Chambers
+CHEESE Blue Castello
+CHEESE Queso Iberico
+DRINK Marcassin Pinot Noir Sonoma Coast Marcassin Vineyard
+CHEESE White Stilton
+DRINK Louis Roederer Brut Champagne Collection
+CHEESE Brick
+CHEESE Meira
+CHEESE Mixte
+CHEESE Rollot
+CHEESE Heidi Gruyere
+CHEESE Bresse Bleu
+CHEESE Serra da Estrela
+CHEESE Woodside Cabecou
+DRINK Snowden Cabernet Sauvignon Napa Valley Brothers Vineyard
+FRUIT Indian Fig Fruit
+CHEESE Paneer
+DRINK Cayuse Syrah Walla Walla Valley Cailloux Vineyard
+DRINK Copella
+FRUIT Damson
+CHEESE Doolin
+CHEESE Button (Innes)
+CHEESE Caboc
+CHEESE Grataron d' Areches
+FRUIT Blood orange
+DRINK Domaine Chandon Brut Rosé California
+DRINK Giuseppe Nada Barbaresco Casot
+CHEESE Pelardon des Corbieres
+CHEESE Sardo
+CHEESE Tommes
+CHEESE L'Aveyronnais
+CHEESE Roncal
+CHEESE Cottage Cheese
+FRUIT Passionfruit
+FRUIT Mamey Apple
+CHEESE Quartirolo Lombardo
+CHEESE Kefalotyri
+DRINK Boundary Breaks Riesling Finger Lakes Dry No.
+DRINK Sprite
+CHEESE Pecorino Romano
+CHEESE Stilton
+CHEESE Marble Cheddar
+DRINK De Wetshof Chardonnay Robertson Bon Vallon
+FRUIT Ugli fruit
+CHEESE Pithtviers au Foin
+CHEESE Pelardon des Cevennes
+CHEESE Halloumi
+CHEESE Cantal
+FRUIT Goji berry
+CHEESE Quark
+CHEESE Evansdale Farmhouse Brie
+CHEESE Pasteurized Processed
+CHEESE Coeur de Camembert au Calvados
+CHEESE Northumberland
+CHEESE Celtic Promise
+CHEESE Montasio
+CHEESE Il Boschetto al Tartufo
+CHEESE Durrus
+CHEESE Farmer
+FRUIT Surinam cherry
+CHEESE Capricorn Goat
+CHEESE Fromage a Raclette
+CHEESE Lyonnais
+CHEESE Bergader
+CHEESE Samso
+CHEESE Kervella Affine
+FRUIT Pawpaw
+CHEESE Brie
+DRINK Minute Maid
+DRINK Squirt
+DRINK Force Majeure Syrah Red Mountain
+CHEESE Coeur de Chevre
+FRUIT Illawarra Plum
+CHEESE Mozzarella (Australian)
+FRUIT Shine Muscat or Vitis Vinifera
+CHEESE Bleu d'Auvergne
+CHEESE Baladi
+CHEESE Colby-Jack
+CHEESE Royalp Tilsit
+CHEESE Canadian Cheddar
+FRUIT Redcurrant
+FRUIT Galia melon
+CHEESE Dolcelatte
+CHEESE Brin d'Amour
+CHEESE Torta del Casar
+DRINK Arterberry Maresh Pinot Noir Dundee Hills Old Vines
+FRUIT Plantain
+CHEESE Podhalanski
+CHEESE Delice des Fiouves
+CHEESE Syrian (Armenian String)
+CHEESE Tetilla
+CHEESE Kadchgall
+CHEESE Cheshire
+FRUIT Coconut
+FRUIT Mangosteen
+CHEESE Cooleney
+FRUIT Watermelon
+CHEESE Anejo Enchilado
+FRUIT Grapefruit
+DRINK Aubert Chardonnay Russian River Valley Eastside
+FRUIT Egg Fruit
+DRINK Domaine du Clos du Fief Juliénas Tradition
+CHEESE Castelo Branco
+CHEESE Broccio
+CHEESE Butte
+FRUIT Currant
+DRINK Philippe Viallet Vin de Savoie
+CHEESE Llanboidy
+CHEESE Sainte Maure
+FRUIT Papaya
+CHEESE Caerphilly
+DRINK Schloss Gobelsburg Riesling Kamptal Schlosskellerei
+CHEESE Airag
+DRINK Rapaura Springs Sauvignon Blanc Marlborough Classic
+CHEESE Crottin de Chavignol
+FRUIT Fig
+DRINK Château de Nalys Châteauneuf-du-Pape
+CHEESE Sirene
+FRUIT Rambutan
+FRUIT Acerola
+CHEESE Bierkase
+CHEESE Chabichou
+CHEESE San Simon
+CHEESE Explorateur
+DRINK Buziaș
+CHEESE Humboldt Fog
+CHEESE Folded cheese with mint
+CHEESE L'Ecir de l'Aubrac
+FRUIT Jambul
+CHEESE Orla
+CHEESE Brousse du Rove
+DRINK Three Sticks Pinot Noir Sonoma Coast Price Family Estates
+CHEESE Munster
+CHEESE Laruns
+CHEESE Tibet
+CHEESE Rubens
+FRUIT Mamey Sapote
+CHEESE Mascarpone Torta
+FRUIT Ice Apple
+CHEESE Peekskill Pyramid
+CHEESE Baguette Laonnaise
+CHEESE Guerbigny
+CHEESE Teifi
+CHEESE Lebbene
+CHEESE Bougon
+DRINK Fiji
+CHEESE Gabriel
+DRINK Krug Brut Champagne
+CHEESE Galette Lyonnaise
+CHEESE Brie de Melun
+FRUIT Tayberry
+CHEESE Boeren Leidenkaas
+CHEESE Chevrotin des Aravis
+CHEESE Picos de Europa
+FRUIT Sloe or Hawthorn Berry
+CHEESE Pave d'Auge
+CHEESE Gruyere
+DRINK Unico Gran Reserva Bodegas Vega Sicilia
+CHEESE Colby
+FRUIT Tamarind
+CHEESE Rabacal
+DRINK Evening Land Chardonnay Eola-Amity Hills Seven Springs
+CHEESE Herrgardsost
+CHEESE Filetta
+CHEESE Cairnsmore
+CHEESE Figue
+DRINK Etxaniz Txakolina Getariako Txakolina Rosado Txomin Etxaniz
+CHEESE Daralagjazsky
+CHEESE Pyengana Cheddar
+FRUIT Blackberry
+CHEESE Fondant de Brebis
+DRINK Burn Cottage Pinot Noir Central Otago Burn Cottage Vineyard
+CHEESE Adelost
+FRUIT Nectarine
+CHEESE Denhany Dorset Drum
+DRINK Cresta
+CHEESE Somerset Brie
+CHEESE Autun
+CHEESE Pannerone
+CHEESE Prince-Jean
+CHEESE Romans Part Dieu
+CHEESE Reblochon
+CHEESE Avaxtskyr
+FRUIT Lulo
+CHEESE Menallack Farmhouse
+CHEESE Scamorza
+CHEESE Crayeux de Roncq
+CHEESE Blarney
+CHEESE Acorn
+CHEESE Ossau-Iraty
+FRUIT Voavanga
+CHEESE Provolone
+CHEESE Vieux Corse
+CHEESE Spenwood
+CHEESE Tala
+DRINK Frijj
+CHEESE Laguiole
+CHEESE Swiss
+CHEESE Provel
+CHEESE Macconais
+CHEESE Brebis du Puyfaucon
+CHEESE Cerney
+CHEESE Morbier
+CHEESE Le Brin
+FRUIT Pear
+DRINK Quatro
+DRINK Suntop
+CHEESE Fromage de Montagne de Savoie
+CHEESE Saint-Nectaire
+DRINK Ridge Geyserville Alexander Valley
+CHEESE Turunmaa
+CHEESE American Cheese
+CHEESE Chaumes
+CHEESE Margotin
+DRINK Alois Lageder Pinot Grigio Vigneti delle Dolomiti Terra Alpina
+FRUIT Kiwifruit
+CHEESE Ricotta Salata
+CHEESE Sap Sago
+DRINK Coca-Cola
+CHEESE Schloss
+CHEESE Butterkase
+CHEESE Croghan
+CHEESE Milleens
+CHEESE Saanenkaese
+CHEESE Mihalic Peynir
+CHEESE Pouligny-Saint-Pierre
+CHEESE Klosterkaese
+CHEESE Olivet Cendre
+CHEESE Crema Agria
+CHEESE Friesla
+DRINK Heitz Cabernet Sauvignon Oakville Martha's Vineyard
+CHEESE Bleu de Septmoncel
+CHEESE Pressato
+CHEESE Manchego
+CHEESE Nokkelost
+CHEESE Creme Fraiche
+CHEESE Palet de Babligny
+CHEESE Devon Blue
+FRUIT Hala Fruit
+DRINK Kinnie
+DRINK Nectar
+DRINK Monte del Frà Custoza Superiore Cà del Magro
+CHEESE Manur
+CHEESE Grana Padano
+CHEESE Sonoma Jack
+CHEESE Cathelain
+DRINK Perrier
+DRINK Green Cola
+FRUIT Salal berry
+FRUIT Abiu
+FRUIT Lemon
+CHEESE Pourly
+FRUIT Honeyberry
+CHEESE Chabis de Gatine
+FRUIT Cantaloupe
+CHEESE Bouyssou
+FRUIT Black sapote
+CHEESE Double Gloucester
+CHEESE Lingot Saint Bousquet d'Orb
+CHEESE Banon
+CHEESE Pont l'Eveque
+CHEESE Coverdale
+CHEESE Roquefort
+FRUIT Persimmon
+CHEESE Danish Fontina
+FRUIT Bilberry
+CHEESE Trois Cornes De Vendee
+FRUIT Rose apple
+CHEESE Etorki
+CHEESE Prastost
+FRUIT Salmonberry
+DRINK Pio Cesare Barbera d'Alba
+DRINK Bodegas Emilio Moro Godello Bierzo El Zarzal
+CHEESE Testouri
+DRINK Rocca di Montegrossi Chianti Classico San Marcellino Gran Selezione
+CHEESE Caciocavallo
+CHEESE Derby
+CHEESE Tete de Moine
+CHEESE Gouda
+DRINK Quinta do Noval Vintage Port
+CHEESE Reggianito
+CHEESE Fresh Mozzarella
+CHEESE Remedou
+CHEESE Saga
+FRUIT Longan
+DRINK Badia a Coltibuono Chianti Classico
+CHEESE Friesian
+FRUIT Chico fruit
+CHEESE Fromage Corse
+CHEESE Queso Majorero
+DRINK Chehalem Chardonnay Willamette Valley Inox Unoaked
+DRINK Solo
+FRUIT Plum
+CHEESE Rustinu
+CHEESE Mamirolle
+CHEESE Waimata Farmhouse Blue
+DRINK Château Léoville Poyferré St.-Julien
+CHEESE Cheddar
+DRINK Saxon Brown Chardonnay Sonoma Coast Durell Vineyard
+CHEESE Oaxaca
+CHEESE Passendale
+CHEESE Lavistown
+CHEESE Picodon de Chevre
+CHEESE Doppelrhamstufel
+DRINK Concha y Toro Syrah Buin Gravas del Maipo
+CHEESE Cachaille
+CHEESE Brie de Meaux
+DRINK Ant Moore Sauvignon Blanc Marlborough Estate Series
+DRINK Jolt Cola
+CHEESE Breakfast Cheese
+CHEESE Finlandia Swiss
+CHEESE Double Worcester
+DRINK Tropicana Tw!ster Soda
+CHEESE Gjetost
+CHEESE Edelpilz
+FRUIT Dragonfruit (or Pitaya)
+DRINK Rochioli Pinot Noir Russian River Valley
+CHEESE Langres
+DRINK Breizh Cola
+CHEESE Brusselae Kaas
+CHEESE Charolais
+FRUIT Tangerine
+CHEESE Trappe (Veritable)
+CHEESE Cougar Gold
+FRUIT Musk melon
+CHEESE Petit Pardou
+DRINK Yazoo Chill
+DRINK Graeme & Julie Bott St.-Joseph White
+CHEESE Goutu
+FRUIT Tangelo
+CHEESE Quatre-Vents
+CHEESE Brinza (Burduf Brinza)
+CHEESE Comte
+CHEESE Longhorn
+CHEESE Dry Jack
+CHEESE Emlett
+FRUIT Magellan Barberry
+CHEESE Penbryn
+CHEESE Abondance
+CHEESE Fourme de Montbrison
+CHEESE Friesekaas
+CHEESE Swaledale
+CHEESE Piora
+CHEESE Fribourgeois
+DRINK Château Pradeaux Côtes de Provence Rosé
+CHEESE Taupiniere
+CHEESE Olivet au Foin
+CHEESE Fourme d' Ambert
+FRUIT Clementine
+CHEESE Pepper jack
+FRUIT Marionberry
+CHEESE Orkney Extra Mature Cheddar
+CHEESE Castelleno
+FRUIT Quince
+FRUIT Kaffir Lime
+DRINK Topsia Cola
+DRINK Château Carbonnieux Pessac-Léognan White
+CHEESE Kernhem
+DRINK Domaine Guiberteau Saumur White
+DRINK Highland Spring
+CHEESE Fontainebleau
+CHEESE Caprice des Dieux
+CHEESE Chaource
+DRINK Orangina
+CHEESE Raschera
+CHEESE Coolea
+CHEESE Tourmalet
+DRINK John Duval Shiraz Barossa Entity
+CHEESE Schabzieger
+DRINK Pet
+DRINK Britvic
+CHEESE Danbo
+FRUIT Kumquat
+DRINK Corona
+CHEESE Ragusano
+DRINK Stéphane Ogier Côtes du Rhône Le Temps Est Venu
+CHEESE Bavarian Bergkase
+CHEESE Stinking Bishop
+CHEESE Greuilh
+DRINK Feudo Montoni Nero d'Avola Sicilia Lagnusa
+CHEESE Baby Swiss
+CHEESE Brebis du Lavort
+CHEESE Ulloa
+CHEESE Duroblando
+CHEESE Lappi
+FRUIT Cherry
+DRINK Talenti Brunello di Montalcino
+CHEESE Four Herb Gouda
+CHEESE Saint-Paulin
+CHEESE Monterey Jack
+CHEESE Beer Cheese
+CHEESE Anthoriro
+DRINK Pago International
+CHEESE Oschtjepka
+CHEESE Fin-de-Siecle
+CHEESE Brin
+FRUIT Pomelo
+CHEESE Tupi
+DRINK Massican Sauvignon Blanc Napa Valley
+DRINK Pepsi
+CHEESE Le Lacandou
+CHEESE Canestrato
+CHEESE Fontal
+FRUIT Gooseberry
+DRINK Masottina Extra Dry Conegliano Valdobbiadene Prosecco Superiore RDO Rive di Ogliano
+DRINK Louis Latour Corton-Charlemagne
+CHEESE Duddleswell
+DRINK Tenute Sella & Mosca Cannonau di Sardegna Riserva
+CHEESE Mascarpone
+CHEESE Castelmagno
+FRUIT Coco De Mer
+FRUIT Cashew
+DRINK Domaine de Villaine Bouzeron
+FRUIT Soursop
+CHEESE Queso Blanco
+CHEESE Maredsous
